@@ -1,6 +1,7 @@
 # Zurlys Homebrew tap
 
 ```sh
+brew trust --cask zurlys/tap/bks   # Homebrew 7 and later: allow this one cask from outside Homebrew
 brew install --cask zurlys/tap/bks
 ```
 
