@@ -1,9 +1,9 @@
 cask "bks" do
   arch arm: "arm64", intel: "universal"
 
-  version "1.0.1"
-  sha256 arm:   "29074c79f1db77be8aa8870a43c01a8c2c8d1747559bdec1c7100c03a74bcdea",
-         intel: "7c6e2f370dc27a692b2f4ebdb8e5cfaeb0056f08320431f1f6767c3d70d12045"
+  version "1.0.2"
+  sha256 arm:   "65183c49878a37284d2943873c79c33fe0ed9fe096a7556c06bca028b531ffd1",
+         intel: "b61d1e2db14ce52782a1c978e42ee0e2906bf9c11284e5ed9122047c8398c4fd"
 
   url "https://github.com/Zurlys/bks/releases/download/v#{version}/bks_#{version}_darwin_#{arch}.tar.gz"
   name "bks"
